@@ -1,0 +1,289 @@
+Observation ID,Date of Observation,Selected Area,Time Period,Observation Interval,Passenger Count,Number of Tricycle Trips
+OBS-0001,2026-11-01,San Andres,Morning,1 hour,30,15
+OBS-0002,2026-11-01,San Andres,Afternoon,1 hour,14,8
+OBS-0003,2026-11-01,San Andres,Evening,1 hour,13,15
+OBS-0004,2026-11-02,San Andres,Morning,1 hour,35,20
+OBS-0005,2026-11-02,San Andres,Afternoon,1 hour,19,17
+OBS-0006,2026-11-02,San Andres,Evening,1 hour,23,17
+OBS-0007,2026-11-03,San Andres,Morning,1 hour,25,18
+OBS-0008,2026-11-03,San Andres,Afternoon,1 hour,28,18
+OBS-0009,2026-11-03,San Andres,Evening,1 hour,23,15
+OBS-0010,2026-11-04,San Andres,Morning,1 hour,40,19
+OBS-0011,2026-11-04,San Andres,Afternoon,1 hour,13,13
+OBS-0012,2026-11-04,San Andres,Evening,1 hour,21,18
+OBS-0013,2026-11-05,San Andres,Morning,1 hour,22,15
+OBS-0014,2026-11-05,San Andres,Afternoon,1 hour,21,16
+OBS-0015,2026-11-05,San Andres,Evening,1 hour,31,18
+OBS-0016,2026-11-06,San Andres,Morning,1 hour,27,18
+OBS-0017,2026-11-06,San Andres,Afternoon,1 hour,18,15
+OBS-0018,2026-11-06,San Andres,Evening,1 hour,19,17
+OBS-0019,2026-11-07,San Andres,Morning,1 hour,20,17
+OBS-0020,2026-11-07,San Andres,Afternoon,1 hour,11,13
+OBS-0021,2026-11-07,San Andres,Evening,1 hour,26,19
+OBS-0022,2026-11-08,San Andres,Morning,1 hour,30,18
+OBS-0023,2026-11-08,San Andres,Afternoon,1 hour,15,16
+OBS-0024,2026-11-08,San Andres,Evening,1 hour,19,19
+OBS-0025,2026-11-01,Consuelo,Morning,1 hour,13,10
+OBS-0026,2026-11-01,Consuelo,Afternoon,1 hour,18,12
+OBS-0027,2026-11-01,Consuelo,Evening,1 hour,21,14
+OBS-0028,2026-11-02,Consuelo,Morning,1 hour,10,11
+OBS-0029,2026-11-02,Consuelo,Afternoon,1 hour,7,7
+OBS-0030,2026-11-02,Consuelo,Evening,1 hour,16,12
+OBS-0031,2026-11-03,Consuelo,Morning,1 hour,18,15
+OBS-0032,2026-11-03,Consuelo,Afternoon,1 hour,6,10
+OBS-0033,2026-11-03,Consuelo,Evening,1 hour,16,8
+OBS-0034,2026-11-04,Consuelo,Morning,1 hour,19,10
+OBS-0035,2026-11-04,Consuelo,Afternoon,1 hour,9,9
+OBS-0036,2026-11-04,Consuelo,Evening,1 hour,11,11
+OBS-0037,2026-11-05,Consuelo,Morning,1 hour,20,15
+OBS-0038,2026-11-05,Consuelo,Afternoon,1 hour,6,11
+OBS-0039,2026-11-05,Consuelo,Evening,1 hour,20,12
+OBS-0040,2026-11-06,Consuelo,Morning,1 hour,18,13
+OBS-0041,2026-11-06,Consuelo,Afternoon,1 hour,10,7
+OBS-0042,2026-11-06,Consuelo,Evening,1 hour,23,16
+OBS-0043,2026-11-07,Consuelo,Morning,1 hour,22,17
+OBS-0044,2026-11-07,Consuelo,Afternoon,1 hour,3,7
+OBS-0045,2026-11-07,Consuelo,Evening,1 hour,8,14
+OBS-0046,2026-11-08,Consuelo,Morning,1 hour,20,10
+OBS-0047,2026-11-08,Consuelo,Afternoon,1 hour,25,16
+OBS-0048,2026-11-08,Consuelo,Evening,1 hour,14,9
+OBS-0049,2026-11-01,Kalingayan,Morning,1 hour,16,12
+OBS-0050,2026-11-01,Kalingayan,Afternoon,1 hour,23,14
+OBS-0051,2026-11-01,Kalingayan,Evening,1 hour,8,9
+OBS-0052,2026-11-02,Kalingayan,Morning,1 hour,23,14
+OBS-0053,2026-11-02,Kalingayan,Afternoon,1 hour,18,14
+OBS-0054,2026-11-02,Kalingayan,Evening,1 hour,25,10
+OBS-0055,2026-11-03,Kalingayan,Morning,1 hour,13,11
+OBS-0056,2026-11-03,Kalingayan,Afternoon,1 hour,17,14
+OBS-0057,2026-11-03,Kalingayan,Evening,1 hour,23,12
+OBS-0058,2026-11-04,Kalingayan,Morning,1 hour,10,12
+OBS-0059,2026-11-04,Kalingayan,Afternoon,1 hour,18,11
+OBS-0060,2026-11-04,Kalingayan,Evening,1 hour,24,12
+OBS-0061,2026-11-05,Kalingayan,Morning,1 hour,27,14
+OBS-0062,2026-11-05,Kalingayan,Afternoon,1 hour,20,12
+OBS-0063,2026-11-05,Kalingayan,Evening,1 hour,19,9
+OBS-0064,2026-11-06,Kalingayan,Morning,1 hour,21,19
+OBS-0065,2026-11-06,Kalingayan,Afternoon,1 hour,32,15
+OBS-0066,2026-11-06,Kalingayan,Evening,1 hour,14,10
+OBS-0067,2026-11-07,Kalingayan,Morning,1 hour,18,14
+OBS-0068,2026-11-07,Kalingayan,Afternoon,1 hour,21,15
+OBS-0069,2026-11-07,Kalingayan,Evening,1 hour,4,6
+OBS-0070,2026-11-08,Kalingayan,Morning,1 hour,10,10
+OBS-0071,2026-11-08,Kalingayan,Afternoon,1 hour,22,14
+OBS-0072,2026-11-08,Kalingayan,Evening,1 hour,19,11
+OBS-0073,2026-11-01,San Teodoro,Morning,1 hour,23,21
+OBS-0074,2026-11-01,San Teodoro,Afternoon,1 hour,20,13
+OBS-0075,2026-11-01,San Teodoro,Evening,1 hour,15,12
+OBS-0076,2026-11-02,San Teodoro,Morning,1 hour,32,24
+OBS-0077,2026-11-02,San Teodoro,Afternoon,1 hour,14,12
+OBS-0078,2026-11-02,San Teodoro,Evening,1 hour,15,16
+OBS-0079,2026-11-03,San Teodoro,Morning,1 hour,18,15
+OBS-0080,2026-11-03,San Teodoro,Afternoon,1 hour,28,10
+OBS-0081,2026-11-03,San Teodoro,Evening,1 hour,24,14
+OBS-0082,2026-11-04,San Teodoro,Morning,1 hour,19,16
+OBS-0083,2026-11-04,San Teodoro,Afternoon,1 hour,19,20
+OBS-0084,2026-11-04,San Teodoro,Evening,1 hour,18,21
+OBS-0085,2026-11-05,San Teodoro,Morning,1 hour,27,16
+OBS-0086,2026-11-05,San Teodoro,Afternoon,1 hour,15,10
+OBS-0087,2026-11-05,San Teodoro,Evening,1 hour,21,17
+OBS-0088,2026-11-06,San Teodoro,Morning,1 hour,13,13
+OBS-0089,2026-11-06,San Teodoro,Afternoon,1 hour,18,14
+OBS-0090,2026-11-06,San Teodoro,Evening,1 hour,26,18
+OBS-0091,2026-11-07,San Teodoro,Morning,1 hour,25,17
+OBS-0092,2026-11-07,San Teodoro,Afternoon,1 hour,31,14
+OBS-0093,2026-11-07,San Teodoro,Evening,1 hour,34,22
+OBS-0094,2026-11-08,San Teodoro,Morning,1 hour,20,14
+OBS-0095,2026-11-08,San Teodoro,Afternoon,1 hour,18,10
+OBS-0096,2026-11-08,San Teodoro,Evening,1 hour,24,17
+OBS-0097,2026-11-01,Mambalili,Morning,1 hour,27,16
+OBS-0098,2026-11-01,Mambalili,Afternoon,1 hour,24,15
+OBS-0099,2026-11-01,Mambalili,Evening,1 hour,32,17
+OBS-0100,2026-11-02,Mambalili,Morning,1 hour,15,11
+OBS-0101,2026-11-02,Mambalili,Afternoon,1 hour,10,16
+OBS-0102,2026-11-02,Mambalili,Evening,1 hour,15,18
+OBS-0103,2026-11-03,Mambalili,Morning,1 hour,27,21
+OBS-0104,2026-11-03,Mambalili,Afternoon,1 hour,22,12
+OBS-0105,2026-11-03,Mambalili,Evening,1 hour,33,19
+OBS-0106,2026-11-04,Mambalili,Morning,1 hour,36,20
+OBS-0107,2026-11-04,Mambalili,Afternoon,1 hour,25,17
+OBS-0108,2026-11-04,Mambalili,Evening,1 hour,18,15
+OBS-0109,2026-11-05,Mambalili,Morning,1 hour,36,21
+OBS-0110,2026-11-05,Mambalili,Afternoon,1 hour,31,19
+OBS-0111,2026-11-05,Mambalili,Evening,1 hour,34,20
+OBS-0112,2026-11-06,Mambalili,Morning,1 hour,32,15
+OBS-0113,2026-11-06,Mambalili,Afternoon,1 hour,23,17
+OBS-0114,2026-11-06,Mambalili,Evening,1 hour,22,17
+OBS-0115,2026-11-07,Mambalili,Morning,1 hour,32,20
+OBS-0116,2026-11-07,Mambalili,Afternoon,1 hour,12,8
+OBS-0117,2026-11-07,Mambalili,Evening,1 hour,17,19
+OBS-0118,2026-11-08,Mambalili,Morning,1 hour,12,17
+OBS-0119,2026-11-08,Mambalili,Afternoon,1 hour,33,19
+OBS-0120,2026-11-08,Mambalili,Evening,1 hour,30,16
+OBS-0121,2026-11-01,Poblacion,Morning,1 hour,21,20
+OBS-0122,2026-11-01,Poblacion,Afternoon,1 hour,20,15
+OBS-0123,2026-11-01,Poblacion,Evening,1 hour,27,20
+OBS-0124,2026-11-02,Poblacion,Morning,1 hour,30,23
+OBS-0125,2026-11-02,Poblacion,Afternoon,1 hour,23,16
+OBS-0126,2026-11-02,Poblacion,Evening,1 hour,37,21
+OBS-0127,2026-11-03,Poblacion,Morning,1 hour,32,20
+OBS-0128,2026-11-03,Poblacion,Afternoon,1 hour,11,9
+OBS-0129,2026-11-03,Poblacion,Evening,1 hour,17,18
+OBS-0130,2026-11-04,Poblacion,Morning,1 hour,17,15
+OBS-0131,2026-11-04,Poblacion,Afternoon,1 hour,29,16
+OBS-0132,2026-11-04,Poblacion,Evening,1 hour,23,13
+OBS-0133,2026-11-05,Poblacion,Morning,1 hour,32,17
+OBS-0134,2026-11-05,Poblacion,Afternoon,1 hour,18,15
+OBS-0135,2026-11-05,Poblacion,Evening,1 hour,23,19
+OBS-0136,2026-11-06,Poblacion,Morning,1 hour,21,19
+OBS-0137,2026-11-06,Poblacion,Afternoon,1 hour,18,17
+OBS-0138,2026-11-06,Poblacion,Evening,1 hour,24,20
+OBS-0139,2026-11-07,Poblacion,Morning,1 hour,20,14
+OBS-0140,2026-11-07,Poblacion,Afternoon,1 hour,30,17
+OBS-0141,2026-11-07,Poblacion,Evening,1 hour,35,21
+OBS-0142,2026-11-08,Poblacion,Morning,1 hour,31,23
+OBS-0143,2026-11-08,Poblacion,Afternoon,1 hour,16,13
+OBS-0144,2026-11-08,Poblacion,Evening,1 hour,34,16
+OBS-0145,2026-11-01,Bunawan Brook,Morning,1 hour,28,17
+OBS-0146,2026-11-01,Bunawan Brook,Afternoon,1 hour,25,13
+OBS-0147,2026-11-01,Bunawan Brook,Evening,1 hour,10,13
+OBS-0148,2026-11-02,Bunawan Brook,Morning,1 hour,22,14
+OBS-0149,2026-11-02,Bunawan Brook,Afternoon,1 hour,23,14
+OBS-0150,2026-11-02,Bunawan Brook,Evening,1 hour,26,14
+OBS-0151,2026-11-03,Bunawan Brook,Morning,1 hour,28,15
+OBS-0152,2026-11-03,Bunawan Brook,Afternoon,1 hour,27,13
+OBS-0153,2026-11-03,Bunawan Brook,Evening,1 hour,25,21
+OBS-0154,2026-11-04,Bunawan Brook,Morning,1 hour,28,19
+OBS-0155,2026-11-04,Bunawan Brook,Afternoon,1 hour,13,13
+OBS-0156,2026-11-04,Bunawan Brook,Evening,1 hour,9,10
+OBS-0157,2026-11-05,Bunawan Brook,Morning,1 hour,30,15
+OBS-0158,2026-11-05,Bunawan Brook,Afternoon,1 hour,25,16
+OBS-0159,2026-11-05,Bunawan Brook,Evening,1 hour,22,14
+OBS-0160,2026-11-06,Bunawan Brook,Morning,1 hour,35,18
+OBS-0161,2026-11-06,Bunawan Brook,Afternoon,1 hour,26,9
+OBS-0162,2026-11-06,Bunawan Brook,Evening,1 hour,26,16
+OBS-0163,2026-11-07,Bunawan Brook,Morning,1 hour,25,18
+OBS-0164,2026-11-07,Bunawan Brook,Afternoon,1 hour,10,11
+OBS-0165,2026-11-07,Bunawan Brook,Evening,1 hour,30,17
+OBS-0166,2026-11-08,Bunawan Brook,Morning,1 hour,18,15
+OBS-0167,2026-11-08,Bunawan Brook,Afternoon,1 hour,24,16
+OBS-0168,2026-11-08,Bunawan Brook,Evening,1 hour,22,9
+OBS-0169,2026-11-01,Libertad,Morning,1 hour,0,10
+OBS-0170,2026-11-01,Libertad,Afternoon,1 hour,16,8
+OBS-0171,2026-11-01,Libertad,Evening,1 hour,6,9
+OBS-0172,2026-11-02,Libertad,Morning,1 hour,16,11
+OBS-0173,2026-11-02,Libertad,Afternoon,1 hour,20,12
+OBS-0174,2026-11-02,Libertad,Evening,1 hour,23,9
+OBS-0175,2026-11-03,Libertad,Morning,1 hour,21,9
+OBS-0176,2026-11-03,Libertad,Afternoon,1 hour,10,9
+OBS-0177,2026-11-03,Libertad,Evening,1 hour,25,15
+OBS-0178,2026-11-04,Libertad,Morning,1 hour,15,17
+OBS-0179,2026-11-04,Libertad,Afternoon,1 hour,1,8
+OBS-0180,2026-11-04,Libertad,Evening,1 hour,24,13
+OBS-0181,2026-11-05,Libertad,Morning,1 hour,0,5
+OBS-0182,2026-11-05,Libertad,Afternoon,1 hour,9,7
+OBS-0183,2026-11-05,Libertad,Evening,1 hour,17,10
+OBS-0184,2026-11-06,Libertad,Morning,1 hour,16,9
+OBS-0185,2026-11-06,Libertad,Afternoon,1 hour,17,11
+OBS-0186,2026-11-06,Libertad,Evening,1 hour,23,17
+OBS-0187,2026-11-07,Libertad,Morning,1 hour,10,10
+OBS-0188,2026-11-07,Libertad,Afternoon,1 hour,11,7
+OBS-0189,2026-11-07,Libertad,Evening,1 hour,17,11
+OBS-0190,2026-11-08,Libertad,Morning,1 hour,12,14
+OBS-0191,2026-11-08,Libertad,Afternoon,1 hour,7,11
+OBS-0192,2026-11-08,Libertad,Evening,1 hour,9,11
+OBS-0193,2026-11-01,Guitas,Morning,1 hour,24,12
+OBS-0194,2026-11-01,Guitas,Afternoon,1 hour,8,12
+OBS-0195,2026-11-01,Guitas,Evening,1 hour,14,12
+OBS-0196,2026-11-02,Guitas,Morning,1 hour,24,19
+OBS-0197,2026-11-02,Guitas,Afternoon,1 hour,25,11
+OBS-0198,2026-11-02,Guitas,Evening,1 hour,23,11
+OBS-0199,2026-11-03,Guitas,Morning,1 hour,10,11
+OBS-0200,2026-11-03,Guitas,Afternoon,1 hour,22,12
+OBS-0201,2026-11-03,Guitas,Evening,1 hour,10,10
+OBS-0202,2026-11-04,Guitas,Morning,1 hour,26,20
+OBS-0203,2026-11-04,Guitas,Afternoon,1 hour,27,15
+OBS-0204,2026-11-04,Guitas,Evening,1 hour,6,10
+OBS-0205,2026-11-05,Guitas,Morning,1 hour,29,17
+OBS-0206,2026-11-05,Guitas,Afternoon,1 hour,21,11
+OBS-0207,2026-11-05,Guitas,Evening,1 hour,27,16
+OBS-0208,2026-11-06,Guitas,Morning,1 hour,17,15
+OBS-0209,2026-11-06,Guitas,Afternoon,1 hour,9,11
+OBS-0210,2026-11-06,Guitas,Evening,1 hour,16,14
+OBS-0211,2026-11-07,Guitas,Morning,1 hour,24,9
+OBS-0212,2026-11-07,Guitas,Afternoon,1 hour,16,12
+OBS-0213,2026-11-07,Guitas,Evening,1 hour,18,14
+OBS-0214,2026-11-08,Guitas,Morning,1 hour,16,18
+OBS-0215,2026-11-08,Guitas,Afternoon,1 hour,27,15
+OBS-0216,2026-11-08,Guitas,Evening,1 hour,19,14
+OBS-0217,2026-11-01,San Marcos,Morning,1 hour,25,16
+OBS-0218,2026-11-01,San Marcos,Afternoon,1 hour,20,15
+OBS-0219,2026-11-01,San Marcos,Evening,1 hour,29,23
+OBS-0220,2026-11-02,San Marcos,Morning,1 hour,30,21
+OBS-0221,2026-11-02,San Marcos,Afternoon,1 hour,18,19
+OBS-0222,2026-11-02,San Marcos,Evening,1 hour,24,18
+OBS-0223,2026-11-03,San Marcos,Morning,1 hour,15,19
+OBS-0224,2026-11-03,San Marcos,Afternoon,1 hour,12,17
+OBS-0225,2026-11-03,San Marcos,Evening,1 hour,27,20
+OBS-0226,2026-11-04,San Marcos,Morning,1 hour,22,16
+OBS-0227,2026-11-04,San Marcos,Afternoon,1 hour,36,23
+OBS-0228,2026-11-04,San Marcos,Evening,1 hour,28,18
+OBS-0229,2026-11-05,San Marcos,Morning,1 hour,33,23
+OBS-0230,2026-11-05,San Marcos,Afternoon,1 hour,28,14
+OBS-0231,2026-11-05,San Marcos,Evening,1 hour,31,17
+OBS-0232,2026-11-06,San Marcos,Morning,1 hour,10,19
+OBS-0233,2026-11-06,San Marcos,Afternoon,1 hour,3,13
+OBS-0234,2026-11-06,San Marcos,Evening,1 hour,20,15
+OBS-0235,2026-11-07,San Marcos,Morning,1 hour,20,23
+OBS-0236,2026-11-07,San Marcos,Afternoon,1 hour,13,16
+OBS-0237,2026-11-07,San Marcos,Evening,1 hour,18,15
+OBS-0238,2026-11-08,San Marcos,Morning,1 hour,27,22
+OBS-0239,2026-11-08,San Marcos,Afternoon,1 hour,13,13
+OBS-0240,2026-11-08,San Marcos,Evening,1 hour,22,14
+OBS-0241,2026-11-01,Nueva Era,Morning,1 hour,24,15
+OBS-0242,2026-11-01,Nueva Era,Afternoon,1 hour,5,7
+OBS-0243,2026-11-01,Nueva Era,Evening,1 hour,31,21
+OBS-0244,2026-11-02,Nueva Era,Morning,1 hour,22,14
+OBS-0245,2026-11-02,Nueva Era,Afternoon,1 hour,14,14
+OBS-0246,2026-11-02,Nueva Era,Evening,1 hour,22,17
+OBS-0247,2026-11-03,Nueva Era,Morning,1 hour,12,20
+OBS-0248,2026-11-03,Nueva Era,Afternoon,1 hour,20,17
+OBS-0249,2026-11-03,Nueva Era,Evening,1 hour,16,11
+OBS-0250,2026-11-04,Nueva Era,Morning,1 hour,26,23
+OBS-0251,2026-11-04,Nueva Era,Afternoon,1 hour,12,11
+OBS-0252,2026-11-04,Nueva Era,Evening,1 hour,28,13
+OBS-0253,2026-11-05,Nueva Era,Morning,1 hour,39,21
+OBS-0254,2026-11-05,Nueva Era,Afternoon,1 hour,30,16
+OBS-0255,2026-11-05,Nueva Era,Evening,1 hour,26,18
+OBS-0256,2026-11-06,Nueva Era,Morning,1 hour,25,19
+OBS-0257,2026-11-06,Nueva Era,Afternoon,1 hour,27,12
+OBS-0258,2026-11-06,Nueva Era,Evening,1 hour,30,22
+OBS-0259,2026-11-07,Nueva Era,Morning,1 hour,27,22
+OBS-0260,2026-11-07,Nueva Era,Afternoon,1 hour,13,11
+OBS-0261,2026-11-07,Nueva Era,Evening,1 hour,12,12
+OBS-0262,2026-11-08,Nueva Era,Morning,1 hour,34,23
+OBS-0263,2026-11-08,Nueva Era,Afternoon,1 hour,24,15
+OBS-0264,2026-11-08,Nueva Era,Evening,1 hour,13,13
+OBS-0265,2026-11-01,Hagnaya,Morning,1 hour,19,18
+OBS-0266,2026-11-01,Hagnaya,Afternoon,1 hour,23,12
+OBS-0267,2026-11-01,Hagnaya,Evening,1 hour,18,18
+OBS-0268,2026-11-02,Hagnaya,Morning,1 hour,19,13
+OBS-0269,2026-11-02,Hagnaya,Afternoon,1 hour,24,17
+OBS-0270,2026-11-02,Hagnaya,Evening,1 hour,16,11
+OBS-0271,2026-11-03,Hagnaya,Morning,1 hour,26,15
+OBS-0272,2026-11-03,Hagnaya,Afternoon,1 hour,14,11
+OBS-0273,2026-11-03,Hagnaya,Evening,1 hour,23,14
+OBS-0274,2026-11-04,Hagnaya,Morning,1 hour,23,13
+OBS-0275,2026-11-04,Hagnaya,Afternoon,1 hour,3,9
+OBS-0276,2026-11-04,Hagnaya,Evening,1 hour,19,15
+OBS-0277,2026-11-05,Hagnaya,Morning,1 hour,34,20
+OBS-0278,2026-11-05,Hagnaya,Afternoon,1 hour,18,17
+OBS-0279,2026-11-05,Hagnaya,Evening,1 hour,19,13
+OBS-0280,2026-11-06,Hagnaya,Morning,1 hour,30,20
+OBS-0281,2026-11-06,Hagnaya,Afternoon,1 hour,33,18
+OBS-0282,2026-11-06,Hagnaya,Evening,1 hour,21,14
+OBS-0283,2026-11-07,Hagnaya,Morning,1 hour,35,26
+OBS-0284,2026-11-07,Hagnaya,Afternoon,1 hour,25,16
+OBS-0285,2026-11-07,Hagnaya,Evening,1 hour,24,17
+OBS-0286,2026-11-08,Hagnaya,Morning,1 hour,21,16
+OBS-0287,2026-11-08,Hagnaya,Afternoon,1 hour,7,7
+OBS-0288,2026-11-08,Hagnaya,Evening,1 hour,16,10
